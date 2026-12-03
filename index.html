@@ -4,9 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>AWAN.DEV — Personal Portfolio</title>
-    <meta name="AWAN DEWAYANA" content="Mahasiwa Sistem Informasi Di Universitas Pamulang yang bersemangat menjelajahi dunia pemrograman,pengelolaan database,kecerdasan buatan (AI),dan pengembangan sistem digital." />
+    <meta name="description" content="Halo, saya Awan Dewayana, mahasiswa Program Studi Sistem Informasi di Universitas Pamulang yang memiliki semangat untuk mempelajari pemrograman, pengelolaan basis data, kecerdasan buatan (AI), serta pengembangan sistem digital." />
     <meta property="og:title" content="AWAN.DEV — Personal Portfolio" />
-    <meta property="og:description" content="Personal portfolio for Junior Developer, Information Systems Student, tech Enthusiast, AI & Database learner." />
+    <meta property="og:description" content="Portofolio Digital Awan Dewayana — Mahasiswa Sistem Informasi Universitas Pamulang." />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -20,17 +20,20 @@
   <body>
     <a class="skip-link" href="#main">Lewati ke konten</a>
 
-    <!-- NAVBAR -->
+    <!-- NAVBAR RINGKAS -->
     <header class="navbar" id="navbar">
       <div class="container nav-inner">
-        <a href="#home" class="logo">AWAN<span>DEV.</span></a>
+        <a href="#profil" class="logo">AWAN<span>DEV.</span></a>
 
         <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
-          <a href="#about">Tentang</a>
-          <a href="#skills">Keahlian</a>
-          <a href="#projects">Pengalaman &amp; Proyek</a>
-          <a href="#process">Proses</a>
-          <a href="#contact" class="btn btn-small">Hubungi Saya</a>
+          <a href="#profil">Profil</a>
+          <a href="#tentang">Tentang</a>
+          <a href="#pendidikan">Pendidikan</a>
+          <a href="#keahlian">Keahlian</a>
+          <a href="#proyek">Proyek</a>
+          <a href="#pkl">PKL</a>
+          <a href="#sertifikasi">Sertifikasi</a>
+          <a href="#contact" class="btn btn-small">Kontak</a>
         </nav>
 
         <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">
@@ -40,37 +43,29 @@
     </header>
 
     <main id="main">
-      <!-- HERO -->
-      <section class="hero" id="home">
+      <!-- 1. PROFIL -->
+      <section class="hero" id="profil">
         <div class="container hero-inner">
           <div class="hero-text reveal">
-            <span class="badge">Program Studi Sistem Informasi-Universitas Pamulang</span>
+            <span class="badge">Program Studi Sistem Informasi — Universitas Pamulang</span>
             <h1>
               AWAN<br />
               <span class="gradient-text">DEWAYANA.</span>
             </h1>
             <p>
-              Halo, Saya <strong>Awan Dewayana</strong> Mahasiwa Sistem Informasi Di Universitas
-               Pamulang yang bersemangat menjelajahi duniapemrograman,
-               pengelolaan database,kecerdasan buatan (AI),dan pengembangan 
-               sistem digital.
+              Halo, saya <strong>Awan Dewayana</strong>, mahasiswa Program Studi Sistem Informasi di Universitas Pamulang yang memiliki semangat untuk mempelajari pemrograman, pengelolaan basis data, kecerdasan buatan (AI), serta pengembangan sistem digital.
             </p>
             <div class="hero-actions">
-              <a href="#projects" class="btn">Lihat Proyek</a>
-              <a href="#contact" class="btn btn-outline">Ayo Berkolaborasi</a>
+              <a href="#proyek" class="btn">Lihat Proyek</a>
+              <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
             </div>
-            <ul class="hero-stats">
-              <li><strong data-count="2">0</strong><span>Project Kelompok</span></li>
-              <li><strong data-count="1">0</strong><span>Project C++</span></li>
-              <li><strong data-count="1">0</strong><span>Semester</span></li>
-            </ul>
           </div>
 
           <div class="hero-visual reveal" aria-hidden="true">
             <div class="orb orb-a"></div>
             <div class="orb orb-b"></div>
             <div class="code-card">
-             <div class="code-dots"><i></i><i></i><i></i></div>
+              <div class="code-dots"><i></i><i></i><i></i></div>
               <pre><code><span class="c-k">const</span> <span class="c-v">me</span> = {
   <span class="c-p">major</span>: <span class="c-s">"Information Systems"</span>,
   <span class="c-p">status</span>: <span class="c-s">"1st Year Student"</span>,
@@ -81,46 +76,70 @@
   <span class="c-p">tools</span>: [<span class="c-s">"VS Code"</span>, <span class="c-s">"PostgreSQL"</span>, 
              <span class="c-s">"draw.io"</span>],
   <span class="c-p">mindset</span>: <span class="c-s">"Learn, Build &amp; Solve"</span>
-};</code></pre> 
+};</code></pre>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ABOUT -->
-      <section class="section" id="about">
+      <!-- 2. TENTANG SAYA (FOTO KIRI + TEKS PENDAMPING KANAN) -->
+      <section class="section section-alt" id="tentang">
         <div class="container about-grid">
           <div class="about-photo reveal">
             <div class="photo-frame">
-             <img src="awan.jpeg" alt="Foto Awan Dewayana" /> 
+              <img src="awan.jpeg" alt="Foto Awan Dewayana" />
             </div>
           </div>
           <div class="reveal">
-            <p class="eyebrow">Tentang Saya</p>
-            <h2>Membangun Solusi Digital Dari Fondasi Logika Dan Sistem.</h2>
+            <p class="eyebrow">01 / Tentang Saya</p>
+            <h2>Mengenal lebih dekat perjalanan dan hal yang saya minati.</h2>
             <p>
-              Saya adalah mahasiswa Program Studi Sistem Informasi di Universitas Pamulang 
-              yang memiliki ketertarikan kuat pada pengembangan perangkat lunak, manajemen 
-              basis data, serta penerapan kecerdasan buatan (AI). Berbekal pengalaman 
-              Praktik Kerja Lapangan (PKL) dan sertifikasi kompetensi teknis dari BNSP, 
-              saya terbiasa menghadapi tantangan teknis secara terstruktur.
+              Saya adalah mahasiswa Program Studi Sistem Informasi di Universitas Pamulang yang memiliki semangat untuk terus belajar dan mengembangkan kemampuan, khususnya di bidang teknologi informasi. Saya senang mempelajari hal-hal baru, mencoba berbagai teknologi, serta meningkatkan keterampilan melalui pembelajaran dan praktik secara langsung.
             </p>
             <p>
-              Saat ini saya terus mengasah kemampuan pemrograman melalui C++, pengembangan 
-              web (HTML, CSS, JavaScript), serta perancangan database relasional untuk 
-              menciptakan sistem yang fungsional dan efisien.
+              Bagi saya, dunia teknologi selalu berkembang dan menuntut kesiapan untuk terus beradaptasi. Melalui latihan pemrograman, eksplorasi basis data, serta pemahaman konsep kecerdasan buatan, saya berkomitmen membangun dasar keilmuan yang kuat secara bertahap dan konsisten.
             </p>
-            <a href="#contact" class="text-link">Mari berbincang →</a>
+            <a href="#pendidikan" class="text-link">Lihat riwayat pendidikan →</a>
           </div>
         </div>
       </section>
 
-      <!-- SKILLS -->
-      <section class="section section-alt" id="skills">
+      <!-- 3. PENDIDIKAN -->
+      <section class="section" id="pendidikan">
         <div class="container">
           <div class="section-head reveal">
-            <p class="eyebrow">Keahlian</p>
-            <h2>Fondasi Teknis &amp; Pengembangan Sistem</h2>
+            <p class="eyebrow">02 / Latar Belakang Akademik</p>
+            <h2>Pendidikan</h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="card reveal">
+              <div class="icon">🎓</div>
+              <h3>Universitas Pamulang (UNPAM)</h3>
+              <p><strong>S1 — Program Studi Sistem Informasi</strong> (2026 – Sekarang)</p>
+              <p>
+                Mempelajari fondasi algoritma dan pemrograman, sistem basis data, sistem bilangan digital, serta pengantar kecerdasan buatan (AI).
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <div class="icon">🏫</div>
+              <h3>SMKN 1 Bawang</h3>
+              <p><strong>Teknik Mekatronika</strong> (2017 - 2021)</p>
+              <p>
+                Menempuh pendidikan kejuruan serta melaksanakan Praktik Kerja Lapangan (PKL) dan uji kompetensi teknis tersertifikasi BNSP.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. KEAHLIAN IT -->
+      <section class="section section-alt" id="keahlian">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">03 / Kompetensi</p>
+            <h2>Keahlian IT</h2>
           </div>
 
           <div class="skills-grid">
@@ -137,10 +156,10 @@
             <article class="card reveal">
               <div class="icon">🗄️</div>
               <h3>Database Management</h3>
-              <p>Perancangan relasi entitas (ERD), struktur tabel, dan kueri basis data relasional.</p>
+              <p>Perancangan diagram relasi entitas (ERD), struktur tabel, dan kueri basis data relasional.</p>
               <div class="bar"><span style="--w: 70%"></span></div>
               <ul class="tags">
-                <li>PostgreSQL</li><li>MySQL</li><li>DBeaver</li><li>draw.io</li>
+                <li>PostgreSQL</li><li>DBeaver</li><li>draw.io</li>
               </ul>
             </article>
 
@@ -150,111 +169,128 @@
               <p>Pengelolaan lingkungan pengembangan kode, dokumentasi sistem, dan dukungan teknis.</p>
               <div class="bar"><span style="--w: 85%"></span></div>
               <ul class="tags">
-                <li>VS Code</li><li>Git</li><li>MS Office</li><li>Canva</li>
+                <li>VS Code</li><li>Git &amp; GitHub</li><li>MS Office</li><li>Canva</li>
               </ul>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- EXPERIENCE & PROJECTS -->
-      <section class="section" id="projects">
+      <!-- 5. PROYEK SISTEM INFORMASI -->
+      <section class="section" id="proyek">
         <div class="container">
           <div class="section-head reveal">
-            <p class="eyebrow">Rekam Jejak</p>
-            <h2>Pengalaman, Sertifikasi &amp; Proyek</h2>
+            <p class="eyebrow">04 / Portofolio Karya</p>
+            <h2>Proyek Sistem Informasi</h2>
           </div>
 
-          <div class="filters reveal" role="group" aria-label="Filter pengalaman dan proyek">
-            <button class="filter active" data-filter="all">Semua</button>
-            <button class="filter" data-filter="experience">Sertifikasi &amp; PKL</button>
-            <button class="filter" data-filter="project">Proyek IT</button>
-          </div>
-
-          <div class="projects-grid" id="projectsGrid">
-            <!-- Sertifikasi BNSP -->
-            <article class="project" data-category="experience">
-              <div class="thumb t1"><span>Sertifikasi BNSP</span></div>
+          <div class="projects-grid">
+            <article class="project reveal">
+              <div class="thumb t2"><span>PROJECT 01 • C++</span></div>
               <div class="project-body">
-                <h3>Sertifikat Kompetensi Teknis (BNSP)</h3>
-                <p>Sertifikasi resmi Badan Nasional Sertifikasi Profesi yang mengakui standar kompetensi teknis secara nasional.</p>
-                <!-- Tempel link Google Drive sertifikat BNSP di dalam href="..." -->
-                <a href="https://drive.google.com/file/d/1Fq5Y3gNEvj7NOYY5tV2YKWBFMxXrzHkr/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="text-link">Lihat Sertifikat →</a>
+                <h3>Program C++ Sederhana</h3>
+                <p>Membuat program sederhana untuk melatih logika algoritma, penggunaan variabel, percabangan, struktur data, dan input-output.</p>
               </div>
             </article>
 
-            <!-- Pengalaman PKL -->
-            <article class="project" data-category="experience">
-              <div class="thumb t3"><span>Pengalaman PKL</span></div>
+            <article class="project reveal">
+              <div class="thumb t5"><span>PROJECT 02 • SQL</span></div>
               <div class="project-body">
-                <h3>Praktik Kerja Lapangan (PKL)</h3>
-                <p>Terlibat langsung dalam lingkungan kerja profesional, membantu operasional teknis serta manajemen pekerjaan tim.</p>
-                <!-- Tempel link Google Drive sertifikat PKL di dalam href="..." -->
-                <a href="https://drive.google.com/file/d/136fHDS6N7TxJCre5Ua7QR8w6P6dwf_oW/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="text-link">Lihat Sertifikat PKL →</a>
-              </div>
-            </article>
-           <!-- Proyek C++ (Tahap Belajar) -->
-            <article class="project" data-category="project">
-              <div class="thumb t2"><span>C++ • Sedang Dipelajari</span></div>
-              <div class="project-body">
-                <h3>Latihan Algoritma &amp; Pemrograman C++</h3>
-                <p>Sedang mempelajari dan mempraktikkan logika dasar pemrograman, percabangan, perulangan, serta pengolahan data sederhana.</p>
+                <h3>Database dengan SQL</h3>
+                <p>Mempelajari perancangan relasi tabel (ERD) dan pengelolaan basis data menggunakan perintah SQL pada PostgreSQL &amp; DBeaver.</p>
               </div>
             </article>
 
-            <!-- Proyek Database (Tahap Belajar) -->
-            <article class="project" data-category="project">
-              <div class="thumb t5"><span>Database • Sedang Dipelajari</span></div>
+            <article class="project reveal">
+              <div class="thumb t1"><span>PROJECT 03 • Sistem</span></div>
               <div class="project-body">
-                <h3>Eksplorasi Basis Data Relasional</h3>
-                <p>Tahap pembelajaran perancangan diagram relasi entitas (ERD) dan pengelolaan tabel dasar menggunakan PostgreSQL &amp; DBeaver.</p>
+                <h3>Analisis Sistem Informasi</h3>
+                <p>Mengerjakan tugas akademik terkait analisis kebutuhan, alur kerja, dan pemahaman proses bisnis dalam suatu sistem informasi.</p>
               </div>
             </article>
 
-            <!-- Proyek Website Portofolio (Selesai / Berjalan) -->
-            <article class="project" data-category="project">
-              <div class="thumb t4"><span>Web Development</span></div>
+            <article class="project reveal">
+              <div class="thumb t3"><span>PROJECT 04 • Akademik</span></div>
               <div class="project-body">
-                <h3>Website Portofolio Pribadi</h3>
-                <p>Situs profil interaktif yang dibangun dari nol menggunakan HTML5, CSS3, dan JavaScript sebagai media dokumentasi belajar.</p>
+                <h3>Dokumen &amp; Laporan Akademik</h3>
+                <p>Menyusun dokumentasi sistem, laporan observasi lapangan, serta materi presentasi terstruktur untuk kebutuhan perkuliahan.</p>
+              </div>
+            </article>
+
+            <article class="project reveal">
+              <div class="thumb t4"><span>PROJECT 05 • AI</span></div>
+              <div class="project-body">
+                <h3>Pengantar Kecerdasan Buatan</h3>
+                <p>Mempelajari konsep dasar kecerdasan buatan (AI), pemanfaatan alat berbasis AI, serta penerapannya dalam kehidupan sehari-hari.</p>
+              </div>
+            </article>
+
+            <article class="project reveal">
+              <div class="thumb t2"><span>PROJECT 06 • Web</span></div>
+              <div class="project-body">
+                <h3>Website Portofolio Digital</h3>
+                <p>Membangun situs portofolio pribadi dari nol menggunakan HTML5, CSS3, dan JavaScript yang dipublikasikan melalui GitHub Pages.</p>
               </div>
             </article>
           </div>
-        </div>      
-      </section>
-
-      <!-- PROCESS -->
-      <section class="section section-alt" id="process">
-        <div class="container">
-          <div class="section-head reveal">
-            <p class="eyebrow">Alur Belajar &amp; Kerja</p>
-            <h2>Dari pemahaman konsep sampai implementasi</h2>
-          </div>
-          <ol class="steps">
-            <li class="reveal"><span>01</span><h3>Analisis</h3><p>Memahami kebutuhan sistem, alur logika, dan struktur data.</p></li>
-            <li class="reveal"><span>02</span><h3>Perancangan</h3><p>Menyusun diagram (ERD/flowchart) dan kerangka antarmuka.</p></li>
-            <li class="reveal"><span>03</span><h3>Implementasi</h3><p>Menulis kode program yang terstruktur dan membangun database.</p></li>
-            <li class="reveal"><span>04</span><h3>Evaluasi</h3><p>Menguji fungsi program, memperbaiki eror, dan mendokumentasikan hasil.</p></li>
-          </ol>
         </div>
       </section>
 
-      <!-- CONTACT -->
-      <section class="section" id="contact">
+      <!-- 6. PENGALAMAN PKL -->
+      <section class="section section-alt" id="pkl">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">05 / Pengalaman Lapangan</p>
+            <h2>Pengalaman PKL</h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="card reveal">
+              <div class="icon">🏢</div>
+              <h3>Praktik Kerja Lapangan (PKL)</h3>
+              <p>
+                Terlibat langsung dalam lingkungan kerja profesional, membantu operasional teknis harian, administrasi data, serta koordinasi kerja tim secara terstruktur.
+              </p>
+              <a href="https://drive.google.com/file/d/136fHDS6N7TxJCre5Ua7QR8w6P6dwf_oW/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="text-link">Lihat Sertifikat PKL →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. SERTIFIKASI TAMBAHAN -->
+      <section class="section" id="sertifikasi">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">06 / Kualifikasi &amp; Lisensi</p>
+            <h2>Sertifikasi Tambahan</h2>
+          </div>
+
+          <div class="skills-grid">
+            <article class="card reveal">
+              <div class="icon">🏅</div>
+              <h3>Sertifikat Kompetensi Teknis (BNSP)</h3>
+              <p>
+                Sertifikasi resmi dari Badan Nasional Sertifikasi Profesi (BNSP) yang mengakui standar kualifikasi dan kompetensi teknis secara nasional.
+              </p>
+              <a href="https://drive.google.com/file/d/1Fq5Y3gNEvj7NOYY5tV2YKWBFMxXrzHkr/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="text-link">Lihat Sertifikat BNSP →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. KONTAK -->
+      <section class="section section-alt" id="contact">
         <div class="container contact-grid">
           <div class="reveal">
-            <p class="eyebrow">Kontak</p>
+            <p class="eyebrow">07 / Kontak</p>
             <h2>Mari terhubung dan belajar bersama.</h2>
             <p>
-              Saya terbuka untuk diskusi seputar teknologi, kolaborasi tugas atau proyek kecil, 
-              maupun kesempatan magang untuk menambah pengalaman di bidang IT.
+              Saya terbuka untuk diskusi seputar teknologi, kolaborasi tugas atau proyek Sistem Informasi, maupun kesempatan magang di bidang IT.
             </p>
             <ul class="contact-list">
-              <!-- Ganti emailkamu@gmail.com dengan alamat email aktifmu -->
-              <li>📧 <a href="dewayanaawan552@gmail.com">dewayanaawan@gmail.com</a></li>
+              <li>📧 <a href="mailto:dewayanaawan552@gmail.com">dewayanaawan552@gmail.com</a></li>
               <li>📍 Tangerang Selatan, Banten</li>
               <li>
-                <!-- Ganti tanda # dengan link profilmu, atau hapus baris yang belum ada -->
                 <a href="https://www.instagram.com/awndwyn?fqnt=MWN4Y3Y1MnpiMWF4eA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a> ·
                 <a href="https://www.linkedin.com/in/awan-dewayana-626b44453" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a> ·
                 <a href="https://github.com/dewayanaawan552-maker" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
@@ -288,7 +324,7 @@
     <footer class="footer">
       <div class="container footer-inner">
         <p>© <span id="year"></span> AWAN.DEV — Dibuat dengan HTML, CSS &amp; JavaScript.</p>
-        <a href="#home" class="text-link">Kembali ke atas ↑</a>
+        <a href="#profil" class="text-link">Kembali ke atas ↑</a>
       </div>
     </footer>
 
